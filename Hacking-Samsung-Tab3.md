@@ -8,6 +8,7 @@ Nos descargamos la imagen desde [LineageOS Samsung Tab 3 7.0](https://download.l
 ## Configuración Android Debug Bridge - adb <p>
 Android debug bridge herramienta de desarrollo que permite la comunicación entre un dispositivo android y el ordenador.<p>
 Antes de hacer cualquier cosa debemos configurar nuestro dispositivo en modo depurador USB para ello en nuestra tablet vamos a: Ajestes -> Acerca del dispositivo -> Numero de compilación <p>
+Después debemos poner el dispositivo en modo BootLoader, con el dispositivo apagado,presionar Home+Volumen - +Apagado/Encendido simultáneamente. 
 tocamos las veces necesarias para ponee el dispositivo en modo USB depurador ( es indicado en la pantalla ).<p>
 Ahora podemos conectar la tablet al ordenador. A continuación ejecutaremos adb en un terminal. <p>
 &emsp;**`# adb devices`**
@@ -46,5 +47,11 @@ Rearancarmos el servicio udev y paramos el servicio adb<p>
 &emsp;**`# service udev restart`** o &emsp;**`# systemctl restart systemd-udevd.service`**<p> 
 &emsp;**`# adb kill-server`**<p>
 &emsp;**`$ adb devices`**<p>
+
+
+## Usando Odin para la ROM
+Todo lo anterior si tienes suerte y ves el dispositivo genial, sino usas Odin, solo para windows. WTF!
+Abrir odin como administrador.
+
 ## Referencias
 git clone https://github.com/M0Rf30/android-udev-rules.git
