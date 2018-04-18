@@ -13,10 +13,14 @@ Ahora podemos conectar la tablet al ordenador. A continuación ejecutaremos adb 
 &emsp;**`# adb devices`**
 
 Cuando conectamos el dispositivo al ordenador, con el comando **lsusb** o **dmesg* el id del usb, de la información obtenida nos quedamos con **idVendor=**.<p>
-Creamos el siguiente fichero con el contenido indicado:<p>
+En la mayoría de los sistemas, ya viene instalado android-udev-rules. Puedes comprobarlo en: 
 
+&emsp;**`# /lib/udev/rules.d/51-android.rules`**
+
+En el caso de no ser así, creamos el siguiente fichero con el contenido indicado:<p>
 Nota: podemos descargarlo de [GitHub](https://github.com/M0Rf30/android-udev-rules.git)<p>
-&emsp;**`# vi /etc/udev/rules.d/51-android.rules`**<p>
+&emsp;**`# vi /etc/udev/rules.d/51-android.rules`**
+
 
 > SUBSYSTEM=="usb", ATTRS{idVendor}=="**numero_idVender**", SYMLINK+="android_adb", MODE="0666", OWNER="**user*"
 <p> 
