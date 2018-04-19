@@ -1,4 +1,17 @@
-# Requistos:
+Puedes seguir las instrucciones de instalación de LineageOS o el siguiente video, yo he seguido el video y he sucumbido a el sistema inoperativo de las ventanas. He de reconocer que para esto sirve :(
+
+***
+1. Descargamos imagen de la Samsung de [TWRP Recovery](https://twrp.me/Devices/)<p>
+[Imagen Samsung Tab 3](https://eu.dl.twrp.me/lt02ltetmo/twrp-3.1.1-0-lt02ltetmo.img.tar.html)
+2. Descargamos programa [Odin](https://odindownload.com/)
+3. Abrimos Odin y cargamos la imagen. <p>
+
+
+
+
+***
+
+# Siguiendo las instrucciones de [LineageOS](https://wiki.lineageos.org/devices/lt02ltespr)
 ## Programas instalados:<p>
 &emsp;**`# apt install adb`**<p>
 &emsp;**`# apt install heimdall-flash heimdall-flash-frontend`**<p>
