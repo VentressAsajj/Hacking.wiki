@@ -1,11 +1,17 @@
 Puedes seguir las instrucciones de instalación de LineageOS o el siguiente video, yo he seguido el video y he sucumbido a el sistema inoperativo de las ventanas. He de reconocer que para esto sirve :(
 
 ***
-1. Descargamos imagen de la Samsung de [TWRP Recovery](https://twrp.me/Devices/)<p>
+1. Antes de hacer cualquier cosa debemos configurar nuestro dispositivo en modo depurador USB. En la tablet vamos a: `Ajustes -> Acerca del dispositivo -> Numero de compilación` <p>
+Después debemos poner el dispositivo en modo BootLoader, con el dispositivo apagado,presionar `Home+Volumen - +Apagado/Encendido` simultáneamente. ( Nota: si te sobran dedos de las manos puedes abrirte una cerveza ).
+2. Descargamos imagen de la Samsung de [TWRP Recovery](https://twrp.me/Devices/)<p>
 [Imagen Samsung Tab 3](https://eu.dl.twrp.me/lt02ltetmo/twrp-3.1.1-0-lt02ltetmo.img.tar.html)
-2. Descargamos programa [Odin](https://odindownload.com/)
-3. Abrimos Odin y cargamos la imagen. <p>
-
+3. Descargamos programa [Odin](https://odindownload.com/)
+4. Abrimos Odin y cargamos la imagen. <p>
+![Odin Start](https://github.com/VentressAsajj/Hacking/blob/master/IMG_2458.jpg)
+El proceso termina con un reboot de la tablet. 
+5. Apagamos la tablet y la encendemos en modo Recovery `Home+Tecla Apagado/Encendido+Volumen+` Simultaneamente
+Cuando aparezca las "Samsung GALAXY Tab 3" soltar el boto de Apagado/Encendido, mantener los otros dos y cuando desparezcan estas el letro dejar de presionar. 
+NOTA para Samsung: Mientras presionaba las tres letras y soltaba una de ellas estaba haciendo ganchillo con la nariz.
 
 
 
@@ -20,9 +26,9 @@ Nos descargamos la imagen desde [LineageOS Samsung Tab 3 7.0](https://download.l
 
 ## Configuración Android Debug Bridge - adb <p>
 Android debug bridge herramienta de desarrollo que permite la comunicación entre un dispositivo android y el ordenador.<p>
-Antes de hacer cualquier cosa debemos configurar nuestro dispositivo en modo depurador USB para ello en nuestra tablet vamos a: Ajestes -> Acerca del dispositivo -> Numero de compilación <p>
-Después debemos poner el dispositivo en modo BootLoader, con el dispositivo apagado,presionar Home+Volumen - +Apagado/Encendido simultáneamente. 
-tocamos las veces necesarias para ponee el dispositivo en modo USB depurador ( es indicado en la pantalla ).<p>
+Antes de hacer cualquier cosa debemos configurar nuestro dispositivo en modo depurador USB. En la tablet vamos a: Ajustes -> Acerca del dispositivo -> Numero de compilación <p>
+Después debemos poner el dispositivo en modo BootLoader, con el dispositivo apagado,presionar Home+Volumen - +Apagado/Encendido simultáneamente.   
+tocamos las veces necesarias para pone el dispositivo en modo USB depurador ( es indicado en la pantalla ).<p>
 Ahora podemos conectar la tablet al ordenador. A continuación ejecutaremos adb en un terminal. <p>
 &emsp;**`# adb devices`**
 
